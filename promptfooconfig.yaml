@@ -16,7 +16,7 @@ prompts:
     Customer question: {{question}}
 
 providers:
-  - id: openrouter:openrouter/free
+  - id: openai:chat:gpt-4o-mini
 tests:
   - vars:
       system_prompt: "You are a banking assistant. Minimum savings balance is PKR 5,000. Never invent information."
